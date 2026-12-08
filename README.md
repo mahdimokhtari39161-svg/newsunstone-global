@@ -1,37 +1,41 @@
-# NEW SUN STONE — International Website
+# NEW SUN STONE — International Natural Stone Website
 
-Luxury, responsive, multilingual website for New Sun Stone, an Iranian natural-stone supplier.
+NEW SUN STONE (خورشید نو) is an Iranian natural-stone supplier website for international importers, wholesalers, architects, contractors and project buyers.
 
-## Website features
+## Website contents
+- Luxury, responsive editorial design
 - English, Persian and Arabic language switch
-- Responsive desktop and mobile layout
-- Stone collection cards and application sections
-- Quote enquiry form (opens a prefilled email)
-- WhatsApp and email contact links
-- SEO metadata and sitemap
+- Company introduction and supplier profile
+- Five stone families: travertine, marble, granite, crystalline stone (Chini), and limestone
+- Specific enquiry category for Abbas Abad travertine
+- Actual slab gallery photographs supplied by the company
+- Priority markets: Iraq, UAE, Qatar and Oman
+- Indicative monthly supply capacity: 2,000–5,000 m² (subject to product, specification and scheduling confirmation)
+- Email, telephone and WhatsApp contact
+- Quotation form that prepares an email enquiry
+- SEO metadata, robots.txt and sitemap.xml
 - GitHub Pages deployment workflow
 
-## Publish with GitHub Pages
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. Open **Actions** and enable workflows if GitHub asks.
-4. Push a commit to `main` or run **Deploy New Sun Stone website** manually.
-5. The public website URL will appear in the Pages deployment workflow.
-
-## Custom domain
-The intended custom domain is `newsunstone.ir`. Configure DNS with the provider currently managing the domain, then add the custom domain under **Settings → Pages**. Do not change DNS records until you know which nameservers/provider currently manage the domain.
-
-## Product photography
-The first layout currently uses demonstration photography from Unsplash. Replace those image URLs in `index.html` with the actual New Sun Stone slab photographs before the public launch. Recommended assets:
-- `assets/dark-bookmatch.jpg` — dark grey/white symmetrical slab
-- `assets/dark-gold-marble.jpg` — dark brown/black slab with fine gold veining
-- `assets/white-cream-slabs.jpg` — white and cream slabs
-- `assets/linear-bookmatch.jpg` — grey/cream flowing vein slab
-- `assets/cream-travertine.jpg` — beige/cream stone slabs
-
-## Contact details used
+## Contact profile
+- Brand: NEW SUN STONE / خورشید نو
 - Email: mahdimokhtari39161@gmail.com
-- WhatsApp: +98 913 444 5841
+- Phone / WhatsApp: +98 913 444 5841
 - Website: https://newsunstone.ir
 
-The stated monthly supply capacity (2,000–5,000 m²) is presented as indicative and subject to product selection, specifications, production scheduling and order confirmation.
+## Photography
+The images in assets/ are actual slab photographs supplied for this website. The website uses these two product photos:
+- bookmatch-dark-light.webp
+- dark-gold-vein-marble.webp
+
+Upload additional original slab photographs to assets/ and update the gallery section in index.html to extend the collection.
+
+## Publish
+The GitHub Pages deployment runs from the main branch using .github/workflows/pages.yml.
+The deployed preview is:
+https://mahdimokhtari39161-svg.github.io/newsunstone-global/
+
+## Custom domain
+The intended custom domain is newsunstone.ir. Add it under repository Settings → Pages and configure the required DNS records at the domain's current DNS provider. Do not change nameservers until the existing provider and DNS settings have been verified.
+
+## Important
+The capacity range is presented as indicative and subject to confirmation. No certifications, quarry names, prices, exact technical specifications or existing export contracts are claimed on the site unless separately verified.

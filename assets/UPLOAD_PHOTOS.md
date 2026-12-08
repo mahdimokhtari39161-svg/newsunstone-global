@@ -1,13 +1,11 @@
-# Replace demonstration photos with New Sun Stone product photos
+# Product photography in the New Sun Stone website
 
-The six photographs attached in ChatGPT are visible to the assistant but are not automatically transferred into GitHub by the repository connector. Upload the original files into this folder through GitHub's **Add file → Upload files** interface before the public launch.
+The assets folder currently includes two actual photographs supplied for the company website:
+- bookmatch-dark-light.webp — dark charcoal and light bookmatched slab
+- dark-gold-vein-marble.webp — dark slab with warm gold-toned veining
 
-Suggested filenames and matching:
-- `dark-bookmatch.jpg` — dramatic black and white symmetrical slab
-- `white-cream-slabs.jpg` — upright white/cream slab bundles
-- `dark-gold-marble.jpg` — dark brown/black slab with fine golden veining
-- `linear-bookmatch.jpg` — black, grey and cream flowing-vein slab
-- `cream-travertine.jpg` — beige/cream large slabs
-- `white-grey-bookmatch.jpg` — broad white/grey bookmatched slabs
-
-Then replace the demonstration image `src` values in `index.html` with these local paths (for example `assets/dark-bookmatch.jpg`). The page is intentionally prepared so photographs can be swapped without rebuilding the site.
+For each additional slab photograph:
+1. Upload the original file to this folder through GitHub (Add file → Upload files).
+2. Use a short descriptive filename.
+3. Add a gallery card in index.html with an accurate material description confirmed by the company.
+4. Do not assign a commercial stone name or technical properties based only on appearance.
